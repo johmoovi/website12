@@ -50,7 +50,7 @@ body {
   box-shadow: 0 10px 30px rgba(214, 93, 130, 0.1);
 }
 
-.card h3 {
+.card h2 {
   font-size: 0.75rem;
   text-transform: uppercase;
   letter-spacing: 1.5px;
